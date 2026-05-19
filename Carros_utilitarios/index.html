@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carros Explorer - Utilitários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Carros<span>Explorer</span></h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#carros">Carros</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow">Seleção de utilitários</span>
+                    <h2>Encontre o utilitário perfeito para suas jornadas</h2>
+                    <p>Compare estilo, conforto e economia na nossa seleção de carros utilitários para o dia a dia.</p>
+
+                    <div class="hero-actions">
+                        <a href="#carros" class="btn-primary">Ver carros</a>
+                        <a href="#sobre" class="btn-secondary">Conheça o projeto</a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <div>
+                            <strong>7</strong>
+                            <span>modelos</span>
+                        </div>
+                        <div>
+                            <strong>100%</strong>
+                            <span>confiáveis</span>
+                        </div>
+                        <div>
+                            <strong>Pronto</strong>
+                            <span>para uso</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-preview">
+                    <img src="assets/fiat_mobi_2023.jpg" alt="Fiat Mobi 2023" />
+                </div>
+            </div>
+        </section>
+
+        <section id="carros" class="grid-container">
+        </section>
+
+        <section id="sobre" class="about">
+            <div class="about-content">
+                <h2>Sobre o Carros Explorer</h2>
+                <p>Este site foi criado para ajudar você a comparar utilitários com estilo, economia e conforto. Navegue pelas opções disponíveis e descubra o carro ideal para suas viagens urbanas e rotineiras.</p>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close" onclick="fecharModal()">×</button>
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+            <ul id="modal-details"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
